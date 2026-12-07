@@ -35,7 +35,7 @@ ACTION:  Delete that <ul>...</ul>. Paste in: outcomes-list-block.html
 ## 6. REMOVE RRVI/ARCHITECTURE BLOCKS FROM "WHAT YOU GET"
 FIND:    three <div> blocks starting with "Why the 70-Document Corpus Is Your Moat"
          through "Immediate Go-To-Market Advantage — RRVI & SMEs",
-         PLUS the line <p>contact@5thelement.ai</p> right after them
+         PLUS the line <p>contact@aiventure.ro</p> right after them
 ACTION:  Delete all of it (content is moving, not disappearing — see step 9)
 
 ## 7. PROOF SECTION (new insertion)
